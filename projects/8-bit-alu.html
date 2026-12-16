@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>8-bit Arithmetic Logic Unit | Erfan Feghhi</title>
+  <meta name="description" content="We built an 8-bit circuit from 74LS logic chips. Two control bits select addition, subtraction or a one-bit shift in either direction.">
+  <link rel="icon" href="../assets/mark.svg">
+  <link rel="stylesheet" href="../style.css">
+  <script defer src="../viewer.js"></script>
+</head>
+<body class="project-page">
+<svg class="icons" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M7 10h6m-3-3v6m5 2 6 6"/></symbol>
+  <symbol id="video" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M10 8v8l6-4Z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.8-.25.8-.56v-2.17c-3.24.71-3.92-1.37-3.92-1.37-.53-1.35-1.3-1.7-1.3-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.73 1.27 3.4.97.1-.75.4-1.27.74-1.56-2.59-.3-5.31-1.29-5.31-5.75 0-1.27.45-2.31 1.2-3.13-.12-.29-.52-1.48.11-3.09 0 0 .99-.32 3.2 1.2a11.23 11.23 0 0 1 5.84 0c2.22-1.52 3.2-1.2 3.2-1.2.64 1.61.24 2.8.12 3.09a4.5 4.5 0 0 1 1.2 3.13c0 4.47-2.73 5.45-5.33 5.74.42.37.79 1.08.79 2.18v3.17c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+  <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+</svg>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><img src="../assets/mark.svg" width="37" height="34" alt="">Erfan Feghhi</a>
+    <a class="back" href="../index.html#8-bit-alu"><svg aria-hidden="true"><use href="#arrow"/></svg> Back to projects</a>
+  </div>
+</header>
+<main>
+  <section class="project-top">
+    <div class="wrap">
+      <div class="eyebrow"><i></i>Digital systems · Spring 2025</div>
+      <h1>8-bit Arithmetic Logic Unit</h1>
+      <p class="lead">We built an 8-bit circuit from 74LS logic chips. Two control bits select addition, subtraction or a one-bit shift in either direction.</p>
+      <p class="credit">With Arghavan Memari</p>
+      <div class="tags"><span>74LS</span><span>Digital Logic</span><span>Proteus</span></div>
+      <div class="resources">
+        <a href="https://github.com/erfan-feghhi/8-bit-Arithmetic-Logic-Unit" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#github"/></svg>GitHub repository</a>
+        <a href="https://github.com/erfan-feghhi/8-bit-Arithmetic-Logic-Unit/blob/main/8-Bit-Arithmetic-logic-Unit/video/2025-09-12%2018-35-01.mkv" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#video"/></svg>Demo video (MKV)</a>
+        <a href="https://github.com/erfan-feghhi/8-bit-Arithmetic-Logic-Unit/tree/main/8-Bit-Arithmetic-logic-Unit/simulation" target="_blank" rel="noopener">Simulation files<svg aria-hidden="true"><use href="#external"/></svg></a>
+        <a href="https://github.com/erfan-feghhi/8-bit-Arithmetic-Logic-Unit/tree/main/8-Bit-Arithmetic-logic-Unit/report" target="_blank" rel="noopener">Project report<svg aria-hidden="true"><use href="#external"/></svg></a>
+      </div>
+    </div>
+  </section>
+  <div class="wrap">
+    <ol class="flow" aria-label="System overview">
+      <li>8-bit operands<svg aria-hidden="true"><use href="#arrow"/></svg></li>
+      <li>Arithmetic or shift<svg aria-hidden="true"><use href="#arrow"/></svg></li>
+      <li>LED output</li>
+    </ol>
+    <div class="study">
+      <article>
+        <section><h2>Four operations, two control bits</h2><p>A 74LS139 decoder interprets the two control bits. The four combinations select addition, subtraction, logical right shift and logical left shift. The circuit uses separate arithmetic and shift paths.</p></section>
+        <section><h2>Sharing hardware between operations</h2><p>The arithmetic path uses 74LS283 adders. For subtraction, 74LS86 XOR gates invert the second operand and the carry input supplies the extra one for two’s complement arithmetic. The shift path uses 74LS194 registers.</p></section>
+        <section><h2>From simulation to breadboard</h2><p>We used 74LS157 multiplexers to route the selected result to LEDs. After simulating the design in Proteus, we assembled it on breadboards and tested all four operations. The repository includes the schematic, simulation and project report.</p></section>
+      </article>
+      <aside aria-label="Project images">
+        <figure>
+          <div class="art"><button type="button" aria-label="Enlarge image: 8-bit arithmetic circuit assembled on breadboards" aria-haspopup="dialog"><img src="../assets/alu.jpg" alt="8-bit arithmetic circuit assembled on breadboards"><svg aria-hidden="true"><use href="#zoom"/></svg></button></div>
+          <figcaption>8-bit arithmetic circuit assembled on breadboards</figcaption>
+        </figure>
+        <figure>
+          <div class="art"><button type="button" aria-label="Enlarge image: Logic diagram of the arithmetic and shift paths" aria-haspopup="dialog"><img src="../assets/alu-logic.png" alt="Logic diagram of the arithmetic and shift paths"><svg aria-hidden="true"><use href="#zoom"/></svg></button></div>
+          <figcaption>Logic diagram of the arithmetic and shift paths</figcaption>
+        </figure>
+      </aside>
+    </div>
+    <div class="next-work"><a class="back" href="../index.html#projects"><svg aria-hidden="true"><use href="#arrow"/></svg> All projects</a>
+      <a href="motor-driver.html"><span>Next project</span>H-Bridge Motor Driver <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+  </div>
+</main>
+<dialog id="viewer" aria-labelledby="caption">
+  <div class="viewer-heading"><h3 id="caption"></h3><button aria-label="Close image" autofocus>×</button></div>
+  <img alt="">
+</dialog>
+</body>
+</html>

@@ -10,21 +10,30 @@ I design digital circuits and build embedded systems. My projects range from an 
 
 <br clear="right">
 
-## Selected projects
+## Research interests
 
-| Project | What it does | Tools and components |
-| --- | --- | --- |
-| [8-bit Arithmetic Logic Unit](https://github.com/erfan-feghhi/8-bit-Arithmetic-Logic-Unit) | Adds, subtracts and shifts 8-bit numbers. Team project. | 74LS logic, Proteus |
-| [ESP32 Smart Lighting](https://github.com/erfan-feghhi/ESP32-Smart-Home-LED-Control) | Controls four lights through a local web interface. | ESP32, Arduino, Wi-Fi |
-| [H-Bridge Motor Driver](https://github.com/erfan-feghhi/BJT-H-Bridge-Motor-Driver) | Changes the direction of a DC motor using discrete transistors. Team project. | BJT, custom PCB, Altium Designer |
-| [Water Tank Controller](https://github.com/erfan-feghhi/STM32-Water-Tank-Control-System) | Monitors water temperature and level in a simulation. Team project. | STM32, PWM, Proteus |
-| [Digital Pulse Counter](https://github.com/erfan-feghhi/NE555-Digital-Pulse-Counter) | Counts pulses over one second and displays four digits. Team project. | NE555, CD4026, Proteus |
+Model predictive control, reinforcement learning for power electronics, and computer vision for robotics.
+
+## Featured projects
+
+- [STM32 Water Tank Controller](https://erfan-feghhi.github.io/projects/stm32-tank.html) · Autumn 2025 · Our team simulated water level and temperature control in Proteus.
+- [ESP32 Smart Lighting](https://erfan-feghhi.github.io/projects/esp32-lighting.html) · Autumn 2025 · I built a model house with four lights controlled from a local web page.
 
 ## Ongoing projects
 
-- **Predictive inverter control** · I’m preparing a paper on using reinforcement learning to improve the accuracy of predictions in an inverter controller.
-- **Rotary inverted pendulum** · I’m implementing PID control on an Arduino to keep the pendulum upright.
-- **Vision-based line-following robot** · I’m using a camera and OpenCV on an Orange Pi to guide a mobile robot along a line.
+- [Rotary Inverted Pendulum](https://erfan-feghhi.github.io/projects/rotary-pendulum.html) · PID control on an Arduino.
+- [Vision-Based Line-Following Robot](https://erfan-feghhi.github.io/projects/line-following-robot.html) · Camera-based steering using OpenCV and an Orange Pi.
+
+## More projects
+
+- [8-bit Arithmetic Logic Unit](https://erfan-feghhi.github.io/projects/8-bit-alu.html) · Spring 2025 · Arithmetic and shifting with 74LS logic.
+- [H-Bridge Motor Driver](https://erfan-feghhi.github.io/projects/motor-driver.html) · Spring 2025 · A bidirectional motor driver on a custom PCB.
+- [Digital Pulse Counter](https://erfan-feghhi.github.io/projects/pulse-counter.html) · Spring 2025 · A four-digit counter with a one-second measurement window.
+
+## Publications
+
+- **Reinforcement Learning for Predictive Inverter Control** · Manuscript in preparation.
+- **IEEE Times 4: Electronics** · Contributor to an issue in press.
 
 ## Experience
 

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ESP32 Smart Lighting | Erfan Feghhi</title>
+  <meta name="description" content="I built a model house with four independently controlled lights. The ESP32 hosts both the Wi-Fi network and the control page, so the system works without a router.">
+  <link rel="icon" href="../assets/mark.svg">
+  <link rel="stylesheet" href="../style.css">
+  <script defer src="../viewer.js"></script>
+</head>
+<body class="project-page">
+<svg class="icons" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M7 10h6m-3-3v6m5 2 6 6"/></symbol>
+  <symbol id="video" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M10 8v8l6-4Z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.8-.25.8-.56v-2.17c-3.24.71-3.92-1.37-3.92-1.37-.53-1.35-1.3-1.7-1.3-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.73 1.27 3.4.97.1-.75.4-1.27.74-1.56-2.59-.3-5.31-1.29-5.31-5.75 0-1.27.45-2.31 1.2-3.13-.12-.29-.52-1.48.11-3.09 0 0 .99-.32 3.2 1.2a11.23 11.23 0 0 1 5.84 0c2.22-1.52 3.2-1.2 3.2-1.2.64 1.61.24 2.8.12 3.09a4.5 4.5 0 0 1 1.2 3.13c0 4.47-2.73 5.45-5.33 5.74.42.37.79 1.08.79 2.18v3.17c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+  <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+</svg>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><img src="../assets/mark.svg" width="37" height="34" alt="">Erfan Feghhi</a>
+    <a class="back" href="../index.html#esp32-lighting"><svg aria-hidden="true"><use href="#arrow"/></svg> Back to projects</a>
+  </div>
+</header>
+<main>
+  <section class="project-top">
+    <div class="wrap">
+      <div class="eyebrow"><i></i>Embedded web interfaces · Autumn 2025</div>
+      <h1>ESP32 Smart Lighting</h1>
+      <p class="lead">I built a model house with four independently controlled lights. The ESP32 hosts both the Wi-Fi network and the control page, so the system works without a router.</p>
+      <p class="credit">Individual project</p>
+      <div class="tags"><span>ESP32</span><span>Arduino</span><span>Web UI</span></div>
+      <div class="resources">
+        <a href="https://github.com/erfan-feghhi/ESP32-Smart-Home-LED-Control" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#github"/></svg>GitHub repository</a>
+
+        <a href="https://github.com/erfan-feghhi/ESP32-Smart-Home-LED-Control/blob/main/Microcontroller%20codes/led-control.ino" target="_blank" rel="noopener">Arduino sketch<svg aria-hidden="true"><use href="#external"/></svg></a>
+        <a href="https://github.com/erfan-feghhi/ESP32-Smart-Home-LED-Control/blob/main/document/project-report-fa.pdf" target="_blank" rel="noopener">Report (Persian)<svg aria-hidden="true"><use href="#external"/></svg></a>
+      </div>
+    </div>
+  </section>
+  <div class="wrap">
+    <ol class="flow" aria-label="System overview">
+      <li>Phone or laptop<svg aria-hidden="true"><use href="#arrow"/></svg></li>
+      <li>ESP32 web server<svg aria-hidden="true"><use href="#arrow"/></svg></li>
+      <li>Four LED channels</li>
+    </ol>
+    <div class="study">
+      <article>
+        <section><h2>A network inside the house</h2><p>I configured the ESP32 as a Wi-Fi access point and ran an HTTP server on the same board. A phone or laptop can connect directly to the board and open a page that represents four rooms.</p></section>
+        <section><h2>Keeping the interface in sync</h2><p>Each LED connects to a separate GPIO output through a current-limiting resistor. The web page sends a request to /toggle to change a light. It reads /status to fetch all four states as JSON, so the switches reflect the state reported by the board.</p></section>
+        <section><h2>Testing the model</h2><p>I tested the access point, web server and independent switching of multiple LEDs on the physical model. The repository contains the Arduino sketch, photographs of the internal wiring and a project report in Persian.</p></section>
+      </article>
+      <aside aria-label="Project images">
+        <figure>
+          <div class="art"><button type="button" aria-label="Enlarge image: Model house for ESP32 lighting control" aria-haspopup="dialog"><img src="../assets/esp.jpg" alt="Model house for ESP32 lighting control"><svg aria-hidden="true"><use href="#zoom"/></svg></button></div>
+          <figcaption>Model house for ESP32 lighting control</figcaption>
+        </figure>
+        <figure>
+          <div class="art"><button type="button" aria-label="Enlarge image: ESP32 wiring inside the model house" aria-haspopup="dialog"><img src="../assets/wiring.jpg" alt="ESP32 wiring inside the model house"><svg aria-hidden="true"><use href="#zoom"/></svg></button></div>
+          <figcaption>ESP32 wiring inside the model house</figcaption>
+        </figure>
+      </aside>
+    </div>
+    <div class="next-work"><a class="back" href="../index.html#projects"><svg aria-hidden="true"><use href="#arrow"/></svg> All projects</a>
+      <a href="8-bit-alu.html"><span>Next project</span>8-bit Arithmetic Logic Unit <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+  </div>
+</main>
+<dialog id="viewer" aria-labelledby="caption">
+  <div class="viewer-heading"><h3 id="caption"></h3><button aria-label="Close image" autofocus>×</button></div>
+  <img alt="">
+</dialog>
+</body>
+</html>

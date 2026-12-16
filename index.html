@@ -4,10 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Erfan Feghhi | Digital Electronics &amp; Embedded Systems</title>
-  <meta name="description" content="Erfan Feghhi, electrical engineering student at Shahid Beheshti University. Digital design, embedded systems and electronics projects.">
+  <meta name="description" content="Erfan Feghhi, electrical engineering student at Shahid Beheshti University. Embedded systems, digital design, predictive control and robotics projects.">
   <link rel="icon" href="assets/mark.svg">
   <link rel="stylesheet" href="style.css">
   <script defer src="app.js"></script>
+  <script defer src="viewer.js"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
@@ -31,6 +32,7 @@
     <nav id="nav">
       <a href="#home" aria-current="location">Home</a>
       <a href="#projects">Projects</a>
+      <a href="#publications">Publications</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
       <a href="#about">About</a>
@@ -51,7 +53,11 @@
       <div class="eyebrow"><i></i><span>Electrical Engineering Student</span></div>
       <h1><span>Erfan Feghhi</span><em>.</em></h1>
       <p class="role">Digital Design &amp; Embedded Systems</p>
-      <p class="lead">I study electrical engineering at Shahid Beheshti University. I design digital circuits, write firmware, and build web interfaces for embedded devices.</p>
+      <p class="lead">I study electrical engineering at Shahid Beheshti University. I build digital circuits and write firmware for embedded controllers.</p>
+      <div class="interests">
+        <h2>Research Interests</h2>
+        <p>Model predictive control, reinforcement learning for power electronics, and computer vision for robotics.</p>
+      </div>
       <div class="actions">
         <a class="button primary" href="#projects"><span>View projects</span><svg class="down"><use href="#arrow"/></svg></a>
         <a class="button outline" href="assets/Erfan-Feghhi-CV.pdf" download><svg><use href="#download"/></svg><span>Download CV</span></a>
@@ -81,14 +87,16 @@
 <section id="projects" class="band">
   <div class="wrap">
     <div class="heading">
-      <h2>Selected Projects</h2>
+      <h2>Featured Projects</h2>
       <a href="#ongoing" id="current-link" hidden>Ongoing projects <svg class="down"><use href="#arrow"/></svg></a>
     </div>
-    <div id="track"></div>
+    <div id="featured"></div>
     <div id="ongoing" hidden>
       <h2>Ongoing Projects</h2>
       <div class="entries"></div>
     </div>
+    <h2 class="more-title">More Projects</h2>
+    <div id="track"></div>
     <a class="all" href="https://github.com/erfan-feghhi?tab=repositories" target="_blank" rel="noopener"><svg><use href="#github"/></svg><span>All repositories on GitHub</span><svg><use href="#external"/></svg></a>
   </div>
 </section>
@@ -96,6 +104,25 @@
   <div class="viewer-heading"><h3 id="caption"></h3><button aria-label="Close image" autofocus>×</button></div>
   <img alt="">
 </dialog>
+<section id="publications" class="wrap band">
+  <div class="heading"><h2>Publications</h2></div>
+  <div class="entries">
+    <article>
+      <div class="category">Manuscript in preparation</div>
+      <div>
+        <h3>Reinforcement Learning for Predictive Inverter Control</h3>
+        <p>I’m investigating whether reinforcement learning can reduce prediction errors in an inverter controller. The goal is to help the controller anticipate how the inverter will respond to its next switching decision.</p>
+      </div>
+    </article>
+    <article>
+      <div class="category">Issue in press</div>
+      <div>
+        <h3>IEEE Times 4: Electronics</h3>
+        <p>Contributor to the forthcoming electronics issue of IEEE Times.</p>
+      </div>
+    </article>
+  </div>
+</section>
 <section id="experience" class="wrap band">
   <div class="heading"><h2>Experience</h2></div>
   <div class="entries"></div>
